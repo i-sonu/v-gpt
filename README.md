@@ -4,7 +4,7 @@
 
 ###  Near-Accurate AI Chatbot for College Campuses
 
-Ask questions in plain English. Get instant, accurate answers along with the query which it was associated to (so that students won't get misinformation) — **100% offline**, powered by semantic search and local LLM.
+Ask questions in plain English. Get instant, accurate answers along with the query which it was associated to (so that students won't get misinformation) — powered by semantic search and local LLM.
 
 <br/>
 
@@ -15,7 +15,6 @@ Ask questions in plain English. Get instant, accurate answers along with the que
 [![Ollama](https://img.shields.io/badge/Ollama-Mistral_7B-4B275F?style=for-the-badge)](https://ollama.ai/)
 
 ![Status](https://img.shields.io/badge/status-Phase_1_Complete-success?style=flat-square)
-![Offline](https://img.shields.io/badge/works-100%25_offline-blue?style=flat-square)
 ![License](https://img.shields.io/badge/license-Educational-lightgrey?style=flat-square)
 
 </div>
@@ -278,7 +277,7 @@ RESPONSE_TIME_TARGET = 2.0    # ⏱️ target seconds per response
 
 ## 🗺️ Roadmap
 
-- ✅ **Phase 1** — Offline web app, chat, admin dashboard, semantic search, analytics 
+- ✅ **Phase 1** — Create web app, chat, admin dashboard, semantic search, analytics 
 - [ ] **Phase 2** — WhatsApp/Gmail faculty submissions, multi-department sync
 - [ ] **Phase 3** — Cloud hosting, multi-language, mobile app
 - [ ] **Phase 4** — Auto-retraining from queries, advanced answer generation
