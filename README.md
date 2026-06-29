@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🎓 V-GPT
+# V-GPT
 
-### *The Offline AI Chatbot for College Campuses*
+###  Near-Accurate AI Chatbot for College Campuses
 
-Ask questions in plain English. Get instant, accurate answers — **100% offline**, powered by semantic search and local LLMs.
+Ask questions in plain English. Get instant, accurate answers along with the query which it was associated to (so that students won't get misinformation) — **100% offline**, powered by semantic search and local LLM.
 
 <br/>
 
@@ -24,11 +24,11 @@ Ask questions in plain English. Get instant, accurate answers — **100% offline
 
 ## 📖 Overview
 
-**V-GPT** is a fully offline AI chatbot built for college students to get instant answers to repetitive academic and administrative questions — *"What is the attendance requirement?"*, *"How do I submit a medical certificate?"*, *"What are the exam eligibility criteria?"*
+**V-GPT** is an AI chatbot built for college students to get instant answers to repetitive academic and administrative questions — *"What is the attendance requirement?"*, *"How do I submit a medical certificate?"*, *"What are the exam eligibility criteria?"*
 
-Instead of matching keywords, V-GPT understands the **meaning** of a question using sentence embeddings and semantic search, then optionally rephrases the answer with a local LLM for a natural, conversational tone. No internet, no external APIs, no data leaving your machine.
+Instead of matching keywords, V-GPT understands the **meaning** of a question using sentence embeddings and semantic search, then optionally rephrases the answer with a local LLM for a natural, conversational tone.
 
-> 💡 Built for campuses that want a smart help-desk assistant without the cloud costs, API keys, or privacy concerns.
+> 💡 Built for campuses that want a smart help-desk assistant without the risk of giving falsely generated responses.
 
 ---
 
@@ -278,7 +278,7 @@ RESPONSE_TIME_TARGET = 2.0    # ⏱️ target seconds per response
 
 ## 🗺️ Roadmap
 
-- [x] **Phase 1** — Offline web app, chat, admin dashboard, semantic search, analytics ✅
+- ✅ **Phase 1** — Offline web app, chat, admin dashboard, semantic search, analytics 
 - [ ] **Phase 2** — WhatsApp/Gmail faculty submissions, multi-department sync
 - [ ] **Phase 3** — Cloud hosting, multi-language, mobile app
 - [ ] **Phase 4** — Auto-retraining from queries, advanced answer generation
@@ -297,11 +297,8 @@ For production use, be sure to:
 ---
 
 <div align="center">
+        
+### (repo open for meaningful contributions from anyone)
 
 ### 🎓 Built with ❤️ for college students and faculty
-
-**Fully offline • Privacy-first • Production-ready**
-
-⭐ *Star this repo if it helped you!*
-
 </div>
